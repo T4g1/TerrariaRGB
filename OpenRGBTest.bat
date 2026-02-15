@@ -1,0 +1,1 @@
+C:\msys64\mingw32\bin\g++.exe -I"C:\Users\T4g1\Documents\Outils\OpenRGB\include" -L"C:\msys64\mingw32\lib" -L"C:\Users\T4g1\Documents\Outils\OpenRGB\build" -o OpenRGBTest.exe OpenRGBTest.cpp -lorgbsdk -lws2_32
